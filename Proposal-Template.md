@@ -2,7 +2,7 @@
 _The Title of the study_
 
 ## Study Leaders
-_Name of authors and the Contacts_
+_Names, Affiliations, and Contacts of Authors_
 
 ## Background
 _The background of the study._
