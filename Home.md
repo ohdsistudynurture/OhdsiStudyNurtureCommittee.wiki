@@ -1,0 +1,10 @@
+** OHDSI Study Nurture Committee **
+
+* Mentoring Program
+
+  1. HIV Descriptive study
+    * Start Date: 12th July 2019
+    * Study leaders: Vojtech Huser, Sigfried Gold
+    * [Study Protocol](https://github.com/Sigfried/HivDescriptive/blob/master/extras/HIV_protocol.docx?raw=true)
+    * [Study Git Repository](https://github.com/Sigfried/HivDescriptive)
+    * [Forked Git Repository](https://github.com/ohdsistudynurture/HivDescriptive)
