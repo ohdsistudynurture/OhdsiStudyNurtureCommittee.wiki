@@ -1,5 +1,3 @@
-# HIV Descriptive Study
-
 ## Study Leaders
 
 ## Background
