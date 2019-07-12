@@ -3,7 +3,7 @@
 ## Proposals
 [Proposal Template](https://github.com/ohdsistudynurture/OhdsiStudyNurtureCommittee/wiki/proposal-template)
 
-Please upload the proposal to the [issue](https://github.com/ohdsistudynurture/OhdsiStudyNurtureCommittee/issues) or send it to Seng Chan You (applegna@gmail.com)
+Please upload the proposal to the [issue](https://github.com/ohdsistudynurture/OhdsiStudyNurtureCommittee/issues)
 
 ## Mentoring Programs
 
