@@ -1,0 +1,21 @@
+## Title
+_The Title of the study_
+
+## Study Leaders
+_Name of authors and the Contacts_
+
+## Background
+_The background of the study._
+
+_Why is this study so important? Why should this study be supported by the OHDSI?_
+
+## Abstract
+_The brief protocol of the study. What will you do?_
+
+## Requirement to the Nurture Committee
+_What do you want the committee to do for you specifically?_ _How can we help you?_
+
+_Please specify your requirement._ 
+
+## Expectation
+_What do you expect after the whole mentoring program?_
