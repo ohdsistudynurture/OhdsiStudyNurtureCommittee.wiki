@@ -9,8 +9,11 @@ _The background of the study._
 
 _Why is this study so important? Why should this study be supported by the OHDSI?_
 
-## Abstract
+## Study Protocol
 _The brief protocol of the study. What will you do?_
+
+## Study Git Repository
+_address of Git Repository of the study_
 
 ## Requirement to the Nurture Committee
 _What do you want the committee to do for you specifically?_ _How can we help you?_
