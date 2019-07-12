@@ -7,4 +7,4 @@
     * [Study Protocol](https://github.com/Sigfried/HivDescriptive/blob/master/extras/HIV_protocol.docx?raw=true)
     * [Study Git Repository](https://github.com/Sigfried/HivDescriptive)
     * [Forked Git Repository](https://github.com/ohdsistudynurture/HivDescriptive)
-    * [Wiki page](https://github.com/ohdsistudynurture/OhdsiStudyNurtureCommittee/wiki/HIV-Descriptive-Study)
+    * [Mentoring Process Wiki Page](https://github.com/ohdsistudynurture/OhdsiStudyNurtureCommittee/wiki/HIV-Descriptive-Study)
