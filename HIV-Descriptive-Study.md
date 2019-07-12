@@ -14,3 +14,7 @@ Sigfried:
 * I haven't tried to customize createTable1 yet, so at the moment I'm creating output by extracting information from the covariates analysis object. Advice about whether to continue with that technique or customize table1 would be helpful.
 
 ## Expectation
+
+## Available Time Table
+
+* Sigfried: 4AM ~ 8AM EST (5PM ~ 9PM Korean Time)
