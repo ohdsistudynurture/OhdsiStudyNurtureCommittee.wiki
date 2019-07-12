@@ -1,4 +1,9 @@
-**OHDSI Study Nurture Committee**
+# OHDSI Study Nurture Committee
+
+## Proposals
+[Proposal Template](https://github.com/ohdsistudynurture/OhdsiStudyNurtureCommittee/wiki/proposal-template)
+
+## Mentoring Programs
 
 1. HIV Descriptive study
 
