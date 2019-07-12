@@ -4,7 +4,11 @@
 
 ## Background
 
-## Abstract
+## Study Protocol
+* [Study Protocol Link](https://github.com/Sigfried/HivDescriptive/blob/master/extras/HIV_protocol.docx?raw=true)
+
+## Study Git Repository
+* https://github.com/Sigfried/HivDescriptive
 
 ## Requirement to the Nurture Committee
 
