@@ -3,6 +3,8 @@
 ## Proposals
 [Proposal Template](https://github.com/ohdsistudynurture/OhdsiStudyNurtureCommittee/wiki/proposal-template)
 
+Please upload the proposal to the [issue](https://github.com/ohdsistudynurture/OhdsiStudyNurtureCommittee/issues) or send it to Seng Chan You (applegna@gmail.com)
+
 ## Mentoring Programs
 
 1. HIV Descriptive study
