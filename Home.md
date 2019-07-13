@@ -1,5 +1,15 @@
 # OHDSI Study Nurture Committee
 
+##The Process of the Mentoring System
+
+1. A researcher who wants to apply to this mentoring program should submit a proposal to the [issue of OHDSI Study Nurture Committee github](https://github.com/ohdsistudynurture/OhdsiStudyNurtureCommittee/issues). Please see the template of the proposal below. 
+
+2. Mentors will review a proposal, and then decide to accept to start a mentoring program. The answer will be recorded in the issue, too  
+
+3. After acceptance of the proposal, mentors fork the study git repository of the mentee to the nurture git.
+
+4. Mentees should list their requests on the issue of their original study GitHub. Mentors will try to solve these issues one by one. At the same time, mentors can raise a question or suggestion about the study on this issue, too. 
+
 ## Proposals
 [Proposal Template](https://github.com/ohdsistudynurture/OhdsiStudyNurtureCommittee/wiki/proposal-template)
 
