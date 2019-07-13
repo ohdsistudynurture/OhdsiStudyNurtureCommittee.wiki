@@ -1,6 +1,6 @@
 # OHDSI Study Nurture Committee
 
-## The Process of the Mentoring System
+## The Process of the Mentoring Program
 
 1. A researcher who wants to apply to this mentoring program should submit a proposal to the [issue of OHDSI Study Nurture Committee github](https://github.com/ohdsistudynurture/OhdsiStudyNurtureCommittee/issues). Please see the template of the proposal below. 
 
