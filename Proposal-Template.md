@@ -10,7 +10,7 @@ _The background of the study._
 _Why is this study so important? Why should this study be supported by the OHDSI?_
 
 ## Study Protocol
-_The brief protocol of the study. What will you do?_
+_The protocol specifying the goal and extent of the study. What will you do?_
 
 ## Study Git Repository
 _address of Git Repository of the study_
